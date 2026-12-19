@@ -1,1 +1,100 @@
+# LendingClub – DAX Measures
 
+## Overview
+This document contains the DAX measures developed for the LendingClub Bank Analytics project using Power BI. These measures support loan portfolio, funding, repayment, and credit risk analysis.
+
+
+### Total Loans
+Counts the distinct number of loans issued.
+
+    Total_Loans =
+    DISTINCTCOUNT('Finance_1(clean)'[id])
+
+### Loan Amount
+Calculates the total loan amount requested.
+
+    Loan_Amount =
+    SUM('Finance_1(clean)'[loan_amnt])
+
+### Average Loan Amount
+Calculates the average requested loan amount.
+
+    Average_Loan_Amount =
+    AVERAGE('Finance_1(clean)'[loan_amnt])
+
+### Funded Amount
+
+    Funded_Amount =
+    SUM('Finance_1(clean)'[funded_amnt])
+
+### Average Funded Amount
+
+    Average_Funded_Amount =
+    AVERAGE('Finance_1(clean)'[funded_amnt])
+
+### Investor Funded Amount
+
+    Funded_Amount_Investor =
+    SUM('Finance_1(clean)'[funded_amnt_inv])
+    
+
+### Principal Received
+
+    Principle_Recieved =
+    SUM('Finance_2 (clean)'[total_rec_prncp])
+
+
+### Charged-Off Loans
+
+    Chargedoff_loans =
+    CALCULATE(
+        DISTINCTCOUNT('Finance_1(clean)'[id]),
+        'Finance_1(clean)'[loan_status] = "charged off"
+    )
+
+### Charge-Off Rate
+
+    Chargedoff_Rate =
+    DIVIDE(
+        [Chargedoff_loans],
+        [Total_Loans],
+        0
+    )
+
+
+### Fully Paid Loans
+
+    Fully_Paid_Loans =
+    CALCULATE(
+        DISTINCTCOUNT('Finance_1(clean)'[id]),
+        'Finance_1(clean)'[loan_status] = "fully paid"
+    )
+
+### Fully Paid Rate
+
+    Fully_Paid_Rate =
+    DIVIDE(
+        [Fully_Paid_Loans],
+        [Total_Loans],
+        0
+    )
+
+
+### Average Interest Rate
+
+    Average_Intrest =
+    AVERAGE('Finance_1(clean)'[int_rate])
+
+### Average DTI
+
+    Average_DTI =
+    AVERAGE('Finance_1(clean)'[dti(debt_to_income_ratio)]) / 100
+
+## Project Application
+
+These measures were used to create KPI cards, funding analysis, repayment visuals, portfolio concentration analysis, and credit risk dashboards in Power BI.
+
+Note:
+- Format Fully_Paid_Rate and Chargedoff_Rate as percentages in Power BI.
+- Average_DTI division by 100 assumes the source values are stored as whole percentages.
+- Original measure names are retained to match the Power BI model.
