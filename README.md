@@ -83,7 +83,7 @@ The project transforms raw financial datasets into interactive Power BI dashboar
               - Loan growth and portfolio concentration.
               - Loan funding and principal recovery analysis.
               
-              ![image alt][Screenshots/1.Loan Portfolio & Credit Risk Analysis.png]
+              ![image alt](Screenshots/1.Loan Portfolio & Credit Risk Analysis.png)
 
           
           **Page 2 – Loan Portfolio & Lending Analysis**
