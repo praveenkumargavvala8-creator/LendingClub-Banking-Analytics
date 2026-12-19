@@ -90,8 +90,9 @@ The project transforms raw financial datasets into interactive Power BI dashboar
               - Funding by home ownership.
               - Loan distribution by grade and loan term.
               - Interactive tooltip for detailed state-wise funding information.
-              ![Loan Portfolio & Lending Analysis](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-Analytics/b7ece4159dda533ecc1fc66541fce3f543f67bed/Screenshots/2.Loan%20Portfolio%20%26%20Lending%20Analysis.png)
-            ### 3. Lending Analysis Tooltip
+
+![Loan Portfolio & Lending Analysis](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-Analytics/b7ece4159dda533ecc1fc66541fce3f543f67bed/Screenshots/2.Loan%20Portfolio%20%26%20Lending%20Analysis.png)
+
 ![Lending Analysis Tooltip](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-Analytics/b7ece4159dda533ecc1fc66541fce3f543f67bed/Screenshots/3.Lending%20Analysis%20Tooltip.png)
               
           **Page 3 – Credit Risk & Loan Default Analysis**
