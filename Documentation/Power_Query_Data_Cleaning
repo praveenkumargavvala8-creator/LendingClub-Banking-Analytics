@@ -1,0 +1,102 @@
+# LendingClub – Data Cleaning & Transformation
+
+## 1. Overview
+
+Data cleaning and transformation were performed in Power BI using Power Query Editor. Two source datasets, `Finance_1.csv` and `Finance_2.csv`, were imported and prepared for analysis.
+
+Instead of modifying the original queries, reference queries were created to preserve the source data.
+
+### Query Structure
+
+| Original Query | Referenced & Cleaned Query |
+|---|---|
+| Finance_1 | Finance_1(clean) |
+| Finance_2 | Finance_2(clean) |
+
+The cleaned queries were loaded into the Power BI data model for further analysis.
+
+## 2. Finance_1 – Data Cleaning
+
+**Source:** `Finance_1.csv`
+
+### Step 1: Data Import
+- Imported the CSV file into Power BI.
+- Promoted the first row as column headers.
+- Assigned appropriate data types to all 24 columns.
+
+### Step 2: Data Type Conversion
+- Converted ID and loan amount columns to whole numbers.
+- Converted funded investor amount and installment to numeric values.
+- Set interest rate to percentage type.
+- Converted issue date to date format.
+- Assigned text types to categorical columns.
+- Converted DTI to numeric format.
+
+### Step 3: Numeric Formatting
+- Rounded `funded_amnt_inv` to two decimal places.
+
+### Step 4: Handling Missing Values
+- Replaced blank values in `emp_title`, `desc`, and `title` with `UNKNOWN`.
+
+### Step 5: Text Cleaning
+- Applied Trim to remove leading and trailing spaces.
+- Applied Clean to remove unwanted non-printable characters.
+- Applied Proper Case to standardize categorical text.
+- Converted `addr_state` to uppercase.
+
+### Step 6: Value Standardization
+- Replaced `N` with `NO` in `pymnt_plan`.
+- Replaced `Y` with `YES` in `pymnt_plan`.
+
+### Step 7: Column Renaming
+- Renamed `dti` to `dti(debt_to_income_ratio)` for better understanding.
+
+## 3. Finance_2 – Data Cleaning
+
+**Source:** `Finance_2.csv`
+
+### Step 1: Data Import
+- Imported the Excel workbook into Power BI.
+- Selected the `Sheet1` worksheet.
+- Promoted the first row as column headers.
+- Assigned appropriate data types to the 25 columns.
+
+### Step 2: Data Type Conversion
+- Converted ID and credit-history columns to whole numbers.
+- Converted payment and recovery columns to numeric values.
+- Converted relevant credit and payment dates to date format.
+- Retained appropriate text and flexible data types where required.
+
+### Step 3: Handling Missing Values
+- Replaced `NA` values with null in:
+  - `mths_since_last_delinq`
+  - `mths_since_last_record`
+
+### Step 4: Numeric Formatting
+- Rounded `revol_util` to two decimal places.
+- Rounded the following financial columns to two decimal places:
+  - `total_pymnt`
+  - `total_pymnt_inv`
+  - `total_rec_int`
+  - `recoveries`
+  - `collection_recovery_fee`
+  - `last_pymnt_amnt`
+
+### Step 5: Text Standardization
+- Converted `initial_list_status` to uppercase.
+
+## 4. Data Modelling
+
+After cleaning both datasets:
+
+- Loaded `Finance_1(clean)` and `Finance_2(clean)` into Power BI.
+- Created a relationship between the two tables using the common `id` column.
+- Used the relationship to combine loan information, borrower details, credit history, and repayment information for analysis.
+
+## 5. Final Outcome
+
+Both datasets were cleaned, standardized, and prepared for Power BI analysis.
+
+The transformation process improved data consistency and prepared the data for DAX calculations, data modelling, KPI development, and interactive dashboard creation.
+
+**Tools Used:** Power BI, Power Query.
