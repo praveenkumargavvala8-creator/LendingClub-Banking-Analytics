@@ -85,7 +85,7 @@ The project transforms raw financial datasets into interactive Power BI dashboar
               
               ![image alt](https://github.com/praveenkumargavvala8-creator/LendingClub-Banking-Analytics/blob/0045efba1e737983fc2253d3f752bf8906530631/Screenshots/1.Loan%20Portfolio%20%26%20Credit%20Risk%20Analysis.png)
 
-          
+          ![1.Loan Portfolio & Credit Risk Analysis](https://github.com/praveenkumargavvala8-creator/LendingClub-Banking-Analytics/blob/0045efba1e737983fc2253d3f752bf8906530631/Screenshots/1.Loan%20Portfolio%20%26%20Credit%20Risk%20Analysis.png)
           **Page 2 – Loan Portfolio & Lending Analysis**
               - Funding by loan purpose.
               - State-wise loan funding.
