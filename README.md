@@ -82,7 +82,7 @@ The project transforms raw financial datasets into interactive Power BI dashboar
               - Funding distribution across loan statuses.
               - Loan growth and portfolio concentration.
               - Loan funding and principal recovery analysis.
-                   ![Loan Portfolio & Credit Risk Analysis](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-                                        Analytics/193103c84c4ce91ed672a1685ea58528b21494f5/Screenshots/1.Loan%20Portfolio%20%26%20Credit%20Risk%20Analysis.png)   
+![Loan Portfolio & Credit Risk Analysis](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-                                       Analytics/193103c84c4ce91ed672a1685ea58528b21494f5/Screenshots/1.Loan%20Portfolio%20%26%20Credit%20Risk%20Analysis.png)   
                         
           **Page 2 – Loan Portfolio & Lending Analysis**
               - Funding by loan purpose.
@@ -91,9 +91,9 @@ The project transforms raw financial datasets into interactive Power BI dashboar
               - Loan distribution by grade and loan term.
               - Interactive tooltip for detailed state-wise funding information.
 
-                    ![Loan Portfolio & Lending Analysis](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-                                             Analytics/b7ece4159dda533ecc1fc66541fce3f543f67bed/Screenshots/2.Loan%20Portfolio%20%26%20Lending%20Analysis.png)
+![Loan Portfolio & Lending Analysis](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-                                             Analytics/b7ece4159dda533ecc1fc66541fce3f543f67bed/Screenshots/2.Loan%20Portfolio%20%26%20Lending%20Analysis.png)
 
-                    ![Lending Analysis Tooltip](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-                                                      Analytics/b7ece4159dda533ecc1fc66541fce3f543f67bed/Screenshots/3.Lending%20Analysis%20Tooltip.png)
+![Lending Analysis Tooltip](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-                                                   Analytics/b7ece4159dda533ecc1fc66541fce3f543f67bed/Screenshots/3.Lending%20Analysis%20Tooltip.png)
               
           **Page 3 – Credit Risk & Loan Default Analysis**
               - Charged-off loan count and charge-off rate.
@@ -101,8 +101,7 @@ The project transforms raw financial datasets into interactive Power BI dashboar
               - Charge-offs by loan purpose.
               - Key Influencers analysis.
               - Credit risk comparison across loan segments.
-
-                    ![Credit Risk & Loan Default Analysis](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-                                           Analytics/b7ece4159dda533ecc1fc66541fce3f543f67bed/Screenshots/4.Credit%20Risk%20%26%20Loan%20Default%20Analysis.png)
+![Credit Risk & Loan Default Analysis](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-                                        Analytics/b7ece4159dda533ecc1fc66541fce3f543f67bed/Screenshots/4.Credit%20Risk%20%26%20Loan%20Default%20Analysis.png)
 
     
               
