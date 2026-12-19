@@ -139,7 +139,7 @@ The project transforms raw financial datasets into interactive Power BI dashboar
           An interactive Power BI analytics solution that brings loan portfolio, funding, borrower, and credit-risk information together.
           
           The analysis provides LendingClub stakeholders with a clearer understanding of portfolio performance, funding exposure, and potential credit-risk areas.
-===========================================================================================================================
+=========================================================================================
 
 ## 7. About Me
 
