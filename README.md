@@ -76,21 +76,24 @@ The project transforms raw financial datasets into interactive Power BI dashboar
     
           Created three dashboard pages and a dedicated tooltip page.
           
-          **Page 1 – Loan Portfolio Overview**
+          **Page 1 – Loan Portfolio & Credit Risk Analysis
               - Overall loan volume and funding performance.
               - Fully paid and charged-off loan analysis.
               - Funding distribution across loan statuses.
               - Loan growth and portfolio concentration.
               - Loan funding and principal recovery analysis.
+              
+                <img width="1325" height="751" alt="D1" src="C:\Users\ADMIN\OneDrive\Desktop\POWERBI_NOTES\Bank_analytics" />
+
           
-          **Page 2 – Lending Analysis**
+          **Page 2 – Loan Portfolio & Lending Analysis**
               - Funding by loan purpose.
               - State-wise loan funding.
               - Funding by home ownership.
               - Loan distribution by grade and loan term.
               - Interactive tooltip for detailed state-wise funding information.
               
-          **Page 3 – Credit Risk Analysis**
+          **Page 3 – Credit Risk & Loan Default Analysis**
               - Charged-off loan count and charge-off rate.
               - Charge-offs by loan grade.
               - Charge-offs by loan purpose.
