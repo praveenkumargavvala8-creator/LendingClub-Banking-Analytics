@@ -82,7 +82,7 @@ The project transforms raw financial datasets into interactive Power BI dashboar
               - Funding distribution across loan statuses.
               - Loan growth and portfolio concentration.
               - Loan funding and principal recovery analysis.
-![Loan Portfolio & Credit Risk Analysis](https://raw.githubusercontent.com/praveenkumargavvala8-creator/LendingClub-Banking-Analytics/193103c84c4ce91ed672a1685ea58528b21494f5/Screenshots/1.Loan%20Portfolio%20%26%20Credit%20Risk%20Analysis.png)
+![Loan Portfolio & Credit Risk Analysis](https://github.com/praveenkumargavvala8-creator/LendingClub-Banking-Analytics/blob/01ac5cf15f41ef3ce9fb9287236705648fbfdcfc/Screenshots/1.Loan%20Portfolio%20%26%20Credit%20Risk%20Analysis.png)
                         
           Page 2 – Loan Portfolio & Lending Analysis
               - Funding by loan purpose.
